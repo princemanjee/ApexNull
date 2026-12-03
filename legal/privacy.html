@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>APEX NULL Privacy Policy</title>
+<meta name="description" content="What APEX NULL collects, why, who can see it, and how to have it removed.">
+<meta name="theme-color" content="#07070d">
+<meta property="og:title" content="APEX NULL Privacy Policy">
+<meta property="og:description" content="What APEX NULL collects, why, who can see it, and how to have it removed.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../media/poster.webp">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="bar glass">
+      <a class="brand" href="../index.html" aria-label="APEX NULL home">
+        <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 24 16 5l13 19h-6.5L16 14.5 9.5 24z" fill="#3fe3ff"/><path d="M11 27h10l-5-7z" fill="#ff7a3d"/></svg>
+        APEX NULL
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="../docs.html">Docs</a>
+        <a href="../download.html">Download</a>
+        <a class="btn btn-small btn-discord" href="https://discord.gg/MZ3T2trKF" rel="noopener">Discord</a>
+        <a class="btn btn-small btn-primary" href="https://apexnull.port0.org" rel="noopener">Play in browser</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap">
+<article class="glass legal doc-body">
+<h1>APEX NULL Privacy Policy</h1>
+<p>Last updated: 3 December 2026</p>
+<p>This policy explains what information APEX NULL (&quot;the game&quot;, &quot;we&quot;, &quot;us&quot;) collects, why, who can see it, and how to have it removed. The game is operated by Prince Rehman Manjee, contactable at princemanjee@gmail.com.</p>
+<p>We have tried to write this in plain language. The short version:</p>
+<ul><li>Playing offline collects nothing. Your settings and lap records stay on your device.</li><li>Online play needs your network address to connect you to a race. We do not keep it except where stated below.</li><li>If you play inside Discord, we receive your Discord user ID and display name, and we record your online race results. <strong>Those results, your display name, and your Discord user ID appear on public leaderboards.</strong></li><li>We do not sell your information, show ads, or use third-party analytics or tracking.</li></ul>
+<h2 id="1-what-we-collect-and-why">1. What we collect, and why</h2>
+<h3 id="1-1-playing-offline-desktop-or-browser-single-player">1.1 Playing offline (desktop or browser, single player)</h3>
+<p>Nothing is sent to us. The game stores these files on your own device only:</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">File</th><th scope="col">Contents</th></tr></thead><tbody><tr><td><code>settings.json</code></td><td>Graphics, audio, display, and accessibility settings</td></tr><tr><td><code>input_overrides.json</code></td><td>Your remapped controls</td></tr><tr><td><code>records.json</code></td><td>Your personal best laps and race times</td></tr></tbody></table></div>
+<p>You can delete them at any time by deleting the game's user data folder (or, in a browser, the site's stored data).</p>
+<h3 id="1-2-online-multiplayer-desktop-or-browser-rooms">1.2 Online multiplayer (desktop or browser rooms)</h3>
+<p>To put you in a race, your device connects to a race server. That server, and any player hosting a race, necessarily sees your <strong>IP address</strong> while you are connected, plus the <strong>pilot name</strong> you chose and your in-race inputs. Other players in the race see your pilot name.</p>
+<ul><li><strong>Rate limiting.</strong> When you create or join a browser room, our lobby counts recent requests per IP address in memory, to stop abuse. This count is not written to disk and is discarded within minutes.</li><li><strong>Race logs.</strong> Each race server writes a log file on the host machine for troubleshooting. It can contain pilot names, connection and disconnection events, and race results. <span class="blank">[[RETENTION PERIOD FOR RACE LOGS, e.g. 30 days]]</span>.</li><li><strong>Races hosted by other players.</strong> If you join a race hosted by another player (for example by join code or direct address), that player's machine receives your IP address. We do not control what they do with it.</li></ul>
+<h3 id="1-3-playing-inside-discord-the-discord-activity">1.3 Playing inside Discord (the Discord Activity)</h3>
+<p>When you launch APEX NULL in Discord, Discord asks you to authorise it. We request only Discord's <code>identify</code> permission. We do <strong>not</strong> request your email address, your friends list, or your list of servers.</p>
+<p>From Discord we receive and use:</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Information</th><th scope="col">Why</th></tr></thead><tbody><tr><td>Discord user ID</td><td>To identify you across races and keep your stats together</td></tr><tr><td>Username / display name</td><td>To show your name to other racers and on leaderboards</td></tr><tr><td>Avatar reference</td><td>To show your picture in the waiting room. We do not store it in our database</td></tr><tr><td>Activity instance ID</td><td>To put everyone in the same Discord channel into the same race</td></tr><tr><td>Discord server (guild) ID</td><td>To build per-server leaderboards. It is reported by your game client, not verified with Discord</td></tr></tbody></table></div>
+<p>The access token Discord gives us is used to confirm who you are with Discord and is not stored in our database.</p>
+<p><strong>Race results.</strong> When an online race on our servers finishes, we record it with our database provider (see section 3). For each race we store the circuit, ruleset, speed class, number of laps, and finish time, plus the Activity instance ID and Discord server ID. For each racer we store the pilot name, team, finishing position, status (finished, eliminated, and so on), race time, best lap, and eliminations. Your entry is linked to a profile holding your Discord user ID, display name, the date you first raced, and the date you last raced.</p>
+<p>If our database is briefly unreachable, results wait in a queue file on the host machine and are sent when it is back. They are deleted from the queue once delivered.</p>
+<p>Single-player races inside Discord are not recorded.</p>
+<h3 id="1-4-performance-reports-off-by-default">1.4 Performance reports (off by default)</h3>
+<p>The game has a tuning mode used during development and testing. It only runs when a player opens a special test link, and only on a lobby where performance reports are switched on. In that mode the game sends frame-rate and timing figures, screen size, graphics settings, and your browser's user agent string. The server stores them with the time and your IP address so we can see how the game runs on slower machines. <span class="blank">[[RETENTION PERIOD FOR PERFORMANCE REPORTS]]</span>. Normal players never send these reports.</p>
+<h3 id="1-5-what-we-do-not-collect">1.5 What we do not collect</h3>
+<p>We do not collect your email address, real name, precise location, contacts, payment details, voice or chat content, or any information from other apps. The web server does not keep access logs. We do not use cookies for tracking, advertising, or analytics.</p>
+<h2 id="2-public-leaderboards">2. Public leaderboards</h2>
+<p><strong>Online race results are public.</strong> Anyone can read the stats database through the game, including:</p>
+<ul><li>your display name and <strong>Discord user ID</strong>,</li><li>your race count, wins, podiums, finishes, eliminations, and best laps,</li><li>circuit records you hold, and</li><li>per-Discord-server leaderboards, which show that you raced in a server with a given ID.</li></ul>
+<p>If you do not want your results to appear, play offline or in single player. You can ask us to delete your profile at any time (section 6).</p>
+<h2 id="3-who-else-handles-your-information">3. Who else handles your information</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Who</th><th scope="col">What they do</th><th scope="col">What they receive</th></tr></thead><tbody><tr><td><strong>Discord</strong></td><td>Hosts the Activity, handles sign-in, and relays all traffic between the Activity and our servers</td><td>Everything the Activity sends. Discord's own privacy policy applies to your use of Discord</td></tr><tr><td><strong>Supabase</strong></td><td>Hosts the stats database</td><td>Profiles and race results as described in 1.3. Data is stored in <span class="blank">[[SUPABASE REGION]]</span></td></tr><tr><td><strong>Other players</strong></td><td>Race with you</td><td>Your pilot name and in-race actions; the host of a player-hosted race also sees your IP address</td></tr><tr><td><strong>Our hosting</strong></td><td>The lobby, race servers, and web server run on machines we operate in Illinois, USA</td><td>Your IP address while connected; race logs</td></tr></tbody></table></div>
+<p>We do not sell or rent personal information, and we do not share it for advertising. We may disclose information if required by law or to protect players and the service from abuse.</p>
+<h2 id="4-how-long-we-keep-it">4. How long we keep it</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Information</th><th scope="col">Kept</th></tr></thead><tbody><tr><td>Local settings and records</td><td>On your device until you delete them</td></tr><tr><td>Rate-limit counters</td><td>Minutes, in memory only</td></tr><tr><td>Race logs</td><td><span class="blank">[[RETENTION PERIOD]]</span></td></tr><tr><td>Performance reports</td><td><span class="blank">[[RETENTION PERIOD]]</span></td></tr><tr><td>Profiles and race results</td><td>Until you ask us to delete them, or until the online service shuts down</td></tr></tbody></table></div>
+<h2 id="5-children">5. Children</h2>
+<p>APEX NULL is not directed at children under 13. Discord requires its users to be at least 13 (older in some countries). If you believe a child under that age has an online profile with us, contact us and we will delete it.</p>
+<h2 id="6-your-choices-and-rights">6. Your choices and rights</h2>
+<p>You can ask us to:</p>
+<ul><li><strong>delete</strong> your profile. Your race entries stay in the records of past races, but are unlinked from you and from your Discord user ID;</li><li><strong>see</strong> the information we hold about you;</li><li><strong>correct</strong> your display name (it also updates automatically from Discord the next time you race online).</li></ul>
+<p>Email princemanjee@gmail.com with your Discord user ID or pilot name. We will verify the request comes from you and act on it within <span class="blank">[[RESPONSE TIME, e.g. 30 days]]</span>.</p>
+<p>Depending on where you live (for example the EU or UK under the GDPR, or California under the CCPA/CPRA), you may have additional rights, including to object to processing, to data portability, and to complain to your data protection authority. Our legal basis for processing online race data is <span class="blank">[[LEGAL BASIS, e.g. legitimate interest in running leaderboards / performance of the service you asked for]]</span>.</p>
+<h2 id="7-security">7. Security</h2>
+<p>Only our lobby server can write to the stats database; game clients can only read the public views. Secret keys are kept out of the game and the source code. Connections from Discord use HTTPS and secure WebSockets. Desktop multiplayer uses UDP and is not encrypted. No system is perfectly secure, and we cannot guarantee it.</p>
+<h2 id="8-changes">8. Changes</h2>
+<p>If we change this policy we will update the date at the top and, for significant changes, tell players in the game or the Discord app listing.</p>
+<h2 id="9-contact">9. Contact</h2>
+<p>Prince Rehman Manjee<br>
+princemanjee@gmail.com<br>
+<span class="blank">[[POSTAL ADDRESS, if required]]</span></p>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="bar glass">
+      <small>&copy; 2026 Prince Rehman Manjee. APEX NULL is an original game.</small>
+      <nav aria-label="Footer">
+        <a href="../index.html">Home</a>
+        <a href="../docs.html">Docs</a>
+        <a href="../download.html">Download</a>
+        <a href="../legal/terms.html">Terms</a>
+        <a href="../legal/privacy.html">Privacy</a>
+        <a href="https://discord.gg/MZ3T2trKF" rel="noopener">Discord</a>
+        <a href="https://github.com/princemanjee/ApexNull/releases" rel="noopener">GitHub releases</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

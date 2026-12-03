@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Download APEX NULL for Windows, macOS and Linux</title>
+<meta name="description" content="Download the latest APEX NULL release for Windows, macOS or Linux, or pick any earlier version.">
+<meta name="theme-color" content="#07070d">
+<meta property="og:title" content="Download APEX NULL for Windows, macOS and Linux">
+<meta property="og:description" content="Download the latest APEX NULL release for Windows, macOS or Linux, or pick any earlier version.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="media/poster.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="bar glass">
+      <a class="brand" href="index.html" aria-label="APEX NULL home">
+        <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 24 16 5l13 19h-6.5L16 14.5 9.5 24z" fill="#3fe3ff"/><path d="M11 27h10l-5-7z" fill="#ff7a3d"/></svg>
+        APEX NULL
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="docs.html">Docs</a>
+        <a href="download.html" aria-current="page">Download</a>
+        <a class="btn btn-small btn-discord" href="https://discord.gg/MZ3T2trKF" rel="noopener">Discord</a>
+        <a class="btn btn-small btn-primary" href="https://apexnull.port0.org" rel="noopener">Play in browser</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section aria-labelledby="dl-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Download</span>
+        <h1 id="dl-title">Get APEX NULL</h1>
+        <p class="lede">Free for Windows, macOS and Linux. Or skip the download and <a href="https://apexnull.port0.org" rel="noopener">play in the browser</a>.</p>
+      </div>
+
+      <div class="dl-main glass" id="dl" aria-live="polite">
+        <p class="status" id="dl-status">Looking up the latest release&hellip;</p>
+        <div id="dl-primary" hidden>
+          <a class="btn btn-primary btn-big" id="dl-button" href="https://github.com/princemanjee/ApexNull/releases">Download</a>
+          <p class="meta" id="dl-meta"></p>
+        </div>
+        <div class="dl-other" id="dl-other" hidden>
+          <label for="dl-select">Other versions and systems</label>
+          <select id="dl-select"></select>
+          <a class="btn" id="dl-select-go" href="https://github.com/princemanjee/ApexNull/releases">Download selected</a>
+        </div>
+        <div id="dl-fallback" hidden>
+          <p id="dl-fallback-text">The release list could not be loaded here. All builds are on GitHub.</p>
+          <a class="btn btn-primary btn-big" href="https://github.com/princemanjee/ApexNull/releases" rel="noopener">Open GitHub releases</a>
+        </div>
+        <noscript>
+          <p>All builds are on <a href="https://github.com/princemanjee/ApexNull/releases">GitHub releases</a>.</p>
+        </noscript>
+        <p class="meta"><a href="https://github.com/princemanjee/ApexNull/releases" rel="noopener">All releases and release notes on GitHub</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="install-title">
+    <div class="wrap grid">
+      <div class="card glass">
+        <h2 id="install-title" class="h3">Install</h2>
+        <ol>
+          <li>Unzip the download anywhere.</li>
+          <li>Open the game inside the folder.</li>
+          <li>Pick <strong>SINGLE RACE</strong> and go. See the <a href="docs.html#quick-start">quick start</a>.</li>
+        </ol>
+      </div>
+      <div class="card glass" id="gatekeeper">
+        <h2 class="h3">Mac: first launch</h2>
+        <div class="note">
+          <p><strong>Gatekeeper note.</strong> The Mac build is not notarised by Apple yet, so macOS blocks the first launch. Right-click (or Control-click) the app and choose <strong>Open</strong>, then <strong>Open</strong> again. If no Open button appears, go to <strong>System Settings &gt; Privacy &amp; Security</strong> and choose <strong>Open Anyway</strong>. You only do this once.</p>
+        </div>
+      </div>
+      <div class="card glass">
+        <h2 class="h3">Windows and Linux</h2>
+        <p>If Windows SmartScreen warns you, choose <strong>More info &gt; Run anyway</strong>. On Linux, if the game does not start, make it executable with <code>chmod +x</code>. Check the <a href="docs.html#requirements">system requirements</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="bar glass">
+      <small>&copy; 2026 Prince Rehman Manjee. APEX NULL is an original game.</small>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="docs.html">Docs</a>
+        <a href="download.html">Download</a>
+        <a href="legal/terms.html">Terms</a>
+        <a href="legal/privacy.html">Privacy</a>
+        <a href="https://discord.gg/MZ3T2trKF" rel="noopener">Discord</a>
+        <a href="https://github.com/princemanjee/ApexNull/releases" rel="noopener">GitHub releases</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+<script src="js/releases.js" defer></script>
+<script src="js/download.js" defer></script>
+</body>
+</html>
